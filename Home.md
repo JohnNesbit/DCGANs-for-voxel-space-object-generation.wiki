@@ -1,5 +1,5 @@
 Welcome to the DCGANs-for-voxel-space-object-generation wiki!
 
 # ROADMAP
-I will add more data(make it a true DCGAN with 5 class database) and better data processing capabilities
-and .FBX mesh support a little after school lets out
+This Repository's development has ended
+I will add .FBX mesh support in a separate repo a little after school lets out.
